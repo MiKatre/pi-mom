@@ -1,6 +1,7 @@
 # mom (Master Of Mischief)
 
-> **Note:** This is a reconstructed version of @badlogic's `pi-mom` ([@mariozechner/pi-mom](https://github.com/badlogic/pi-mono/tree/main/packages/mom)) recovered from NPM. Its successor is [pi-chat](https://github.com/earendil-works/pi-chat).
+> **Note:** This is a reconstructed version of @badlogic's `pi-mom` (https://github.com/badlogic/pi-mono/tree/main/packages/mom) recovered from NPM. Its successor is [pi-chat](https://github.com/earendil-works/pi-chat).
+
 A Slack bot powered by an LLM that can execute bash commands, read/write files, and interact with your development environment. Mom is **self-managing**. She installs her own tools, programs [CLI tools (aka "skills")](https://mariozechner.at/posts/2025-11-02-what-if-you-dont-need-mcp/) she can use to help with your workflows and tasks, configures credentials, and maintains her workspace autonomously.
 
 ## Features
